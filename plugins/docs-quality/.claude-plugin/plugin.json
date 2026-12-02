@@ -1,0 +1,12 @@
+{
+  "name": "docs-quality",
+  "version": "0.1.0",
+  "description": "Write and review documentation for humans first and agents second: core vs meta docs, structure for attention, Simplified Technical English, doc upkeep, and a slop check.",
+  "author": {
+    "name": "jtreutel",
+    "url": "https://github.com/jtreutel"
+  },
+  "homepage": "https://github.com/jtreutel/claude-skills",
+  "license": "MIT",
+  "keywords": ["skills", "documentation", "writing", "simplified-technical-english", "slop"]
+}

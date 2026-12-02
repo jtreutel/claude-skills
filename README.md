@@ -31,7 +31,8 @@ A skill appears in the `/` menu as `/<plugin>:<skill>` — for example `/working
 
 | Plugin | What it does |
 |--------|--------------|
-| `working-style` | Applies my engineering and technical-writing preferences: Simplified Technical English, no-slop documents and a slop check, lean dependencies, production-ready defaults, explain-the-why, and IaC state safety. |
+| `working-style` | Applies my engineering and writing preferences: Simplified Technical English in all technical language, honest reports, tight drafts, lean dependencies, production-ready defaults, and IaC state safety. Uses `docs-quality` for document rules. |
+| `docs-quality` | Write and review docs for humans first and agents second: core vs meta docs, structure for human attention, Simplified Technical English, doc upkeep, and a slop check. Install with `claude plugin install docs-quality@claude-skills`. |
 
 ## Repo layout
 

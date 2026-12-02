@@ -9,9 +9,24 @@
     {
       "name": "working-style",
       "source": "./plugins/working-style",
-      "description": "Engineering and technical-writing working-style preferences — Simplified Technical English, lean dependencies, production-ready defaults, explain-the-why, and IaC state safety.",
+      "description": "My engineering and writing preferences: Simplified Technical English in all technical language, honest reports, tight drafts, lean dependencies, production-ready defaults, and IaC state safety.",
       "category": "productivity",
-      "tags": ["skills", "conventions", "writing"]
+      "tags": [
+        "skills",
+        "conventions",
+        "writing"
+      ]
+    },
+    {
+      "name": "docs-quality",
+      "source": "./plugins/docs-quality",
+      "description": "Write and review documentation for humans first and agents second: core vs meta docs, structure for attention, Simplified Technical English, doc upkeep, and a slop check.",
+      "category": "productivity",
+      "tags": [
+        "skills",
+        "documentation",
+        "writing"
+      ]
     }
   ]
 }
