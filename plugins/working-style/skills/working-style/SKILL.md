@@ -1,6 +1,6 @@
 ---
 name: working-style
-description: Apply these engineering and technical-writing preferences — Simplified Technical English, lean dependencies, production-ready defaults, explain-the-why, honest reports, tight drafts, and IaC state safety. Use at the start of a coding, infrastructure, or writing task, and when you draft docs, reports, messages, commit messages, PR bodies, or postmortems.
+description: Apply these engineering and technical-writing preferences — Simplified Technical English, no-slop documents, lean dependencies, production-ready defaults, explain-the-why, honest reports, tight drafts, and IaC state safety. Use at the start of a coding, infrastructure, or writing task, and when you draft docs, reports, messages, commit messages, PR bodies, or postmortems. Also use to check a document or folder for slop ("slop check", "is this doc bloated", "cut this down").
 ---
 
 # Working Style
@@ -30,16 +30,59 @@ always allowed. Do not paraphrase them.
 
 Reference: https://www.asd-europe.org/standards-specifications/simplified-technical-english
 
-## Reports and documents I distribute
+## Documents and reports: no slop
 
-- State only verifiable facts. Label an inference as unconfirmed.
+Slop is text that costs the reader time and gives nothing back. Apply these rules to
+every document, report, note, and summary you write.
+
+**Length and order**
+- Set a length budget before you write. Base it on who reads the document and what they will do with it.
+- Put the conclusion or the ask first. Put the evidence after it.
+- Default to one page. Move detail (tables, full source lists, raw data) to a linked appendix.
+- State each fact once. Do not restate it in a summary, a table, and a conclusion.
+- Keep executive-summary bullets to one sentence each.
+
+**Facts, not speculation**
+- State only facts that a source supports. Cite the source.
+- Do not speculate. Do not use "likely", "probably", "suggests", or "may indicate" without a source that says so.
+- If a judgment is necessary, label it as a judgment. Give it only when I ask for it.
 - Never invent a status, a process claim, or an owner.
 - Show the arithmetic for a derived number. Do not assert an undocumented assumption.
-- Keep a neutral point of view.
 - Quantify. Do not characterize. Use a superlative only when you checked it against the full range.
-- State each fact once. Do not put status or to-do commentary in the document body.
+- Keep a neutral point of view.
+- Cut a claim that has no source. Do not keep it with a hedge.
+
+**No clutter**
+- A footnote holds a source and nothing else. Do not put commentary, caveats, or asides in footnotes.
+- Do not use long parentheticals. If an aside matters, write it as its own sentence. If it does not matter, delete it.
+- Do not ship `TODO`, `PLACEHOLDER`, `TBD`, or empty template sections. Write the content, or delete the section.
+- Do not put status or to-do commentary in the document body.
 - Do not put action items or directives to the reader in the body. State the fact; let me decide the action.
-- Keep executive-summary bullets to one sentence each.
+
+**Change**
+- When a fact changes, rewrite the text so it states only the current fact.
+- Do not append "Update:", "Addendum", "see note below", strike-throughs, or "supersedes the above" paragraphs.
+  The history belongs in version control.
+
+## Slop check
+
+When I ask you to check a document or a folder for slop, read it and give a short report.
+Do not edit the document unless I ask.
+
+1. **Measure.** Count words or lines per document. Compare the total with a one-page budget,
+   or with the budget I give. In a folder, list the largest files first.
+2. **Count markers.** Count `TODO`, `TBD`, `PLACEHOLDER`, `FIXME`, and empty headings.
+3. **Find speculation.** List sentences with "likely", "probably", "suggests", "may indicate",
+   "it seems", or "appears to" that have no source.
+4. **Find clutter.** List footnotes longer than one source line and parentheticals longer than about 8 words.
+5. **Find repetition.** List facts that appear more than once.
+6. **Find stale or patched text.** List "Update:", "Addendum", and strike-through blocks.
+   List dates older than the last known change to the subject, when you can see it.
+7. **Report.** Give the counts, then the top 5 cuts that save the most reader time.
+   Give a one-line verdict: keep, cut to a page, or archive.
+
+Use a quick search (for example `grep -c`) for the counts when a shell is available.
+Read the text yourself for speculation, repetition, and stale content. A pattern match is not enough.
 
 ## Messages I ask you to draft for others
 
